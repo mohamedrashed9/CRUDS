@@ -115,3 +115,55 @@ table button {
   height: 30px;
   border-radius: 20px;
 }
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tableWrapper table {
+  min-width: 700px;
+}
+
+@media (max-width: 768px) {
+  .cruds {
+    width: 92%;
+  }
+
+  .price {
+    flex-wrap: wrap;
+  }
+
+  .price input {
+    width: calc(50% - 3px);
+  }
+
+  .price small {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .cruds {
+    width: 95%;
+  }
+
+  .head h2 {
+    font-size: 22px;
+  }
+
+  .btnSearch {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .btnSearch button {
+    width: 100%;
+  }
+
+  table {
+    border-spacing: 4px;
+    font-size: 13px;
+  }
+}
